@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Web.Client\wwwroot\appsettings.Development.json
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Web.Client\wwwroot\appsettings.json

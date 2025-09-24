@@ -1,0 +1,4 @@
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\obj\Debug\net9.0\staticwebassets.build.json

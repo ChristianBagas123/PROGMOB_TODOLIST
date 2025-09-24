@@ -1,0 +1,7 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\wwwroot\app.css
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\wwwroot\bootstrap\bootstrap.min.css
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList.Shared\wwwroot\bootstrap\bootstrap.min.css.map

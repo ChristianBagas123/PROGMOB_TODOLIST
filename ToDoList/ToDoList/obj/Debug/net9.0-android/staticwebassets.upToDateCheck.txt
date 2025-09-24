@@ -1,0 +1,4 @@
+wwwroot\app.css
+wwwroot\index.html
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList\wwwroot\app.css
+D:\Project PROGMOB\ToDoList\ToDoList\ToDoList\wwwroot\index.html
